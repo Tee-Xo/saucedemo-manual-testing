@@ -1,7 +1,3 @@
-# Saucedemo Manual Testing
-
-Manual software testing portfolio project covering test planning, test case design, functional testing, test execution and defect reporting using SauceDemo.
-
 # SauceDemo | Manual Software Testing Portfolio
 
 ## Project Overview
